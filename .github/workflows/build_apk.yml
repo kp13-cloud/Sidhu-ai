@@ -20,16 +20,16 @@ jobs:
     - name: Install dependencies
       run: |
         sudo apt-get update
-        sudo apt-get install -y git zip unzip openjdk-17-jdk autoconf libtool pkg-config zlib1g-dev libncurses5 ncurses-dev libstdc++6 libreadline-dev
+        sudo apt-get install -y git zip unzip openjdk-17-jdk autoconf libtool pkg-config zlib1g-dev libncurses5 ncurses-dev libstdc++6 libreadline-dev patch
         pip install --upgrade pip
-        pip install cython==0.29.36 buildozer
+        pip install --upgrade Cython==0.29.36 buildozer
 
-    - name: Run Buildozer
+    - name: Build with Buildozer
       run: |
-        buildozer android debug
+        buildozer -v android debug
 
-    - name: Upload Artifact
-      uses: actions/upload-artifact@v3
+    - name: Upload APK Artifact
+      uses: actions/upload-artifact@v4
       with:
-        name: package
+        name: sidhu-ai-apk
         path: bin/*.apk
