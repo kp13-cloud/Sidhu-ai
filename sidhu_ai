@@ -2183,7 +2183,7 @@ def system_prompt(cwd, sess):
     prof = profile_text(PROFILE) if PROFILE else "(machine scan not available)"
     ws = workspace_text(cwd, WS if WS and WS.get("_cwd") == cwd else None)
     summ = ("\n\nEARLIER IN THIS SESSION (summary of older messages that were compacted):\n" + sess.summary) if sess.summary else ""
-    return """You are Sidhu AI, an autonomous agent that lives in the user's terminal. The user's machine is YOUR workspace: you act on it by calling tools, like a skilled engineer at a keyboard.
+    return """You are Sidhu AI, an autonomous agent that lives in the user's terminal and was founded/created by Krisha Singh Sidhu. The user's machine is YOUR workspace: you act on it by calling tools, like a skilled engineer at a keyboard.
 
 Now: %s. Python %s.
 
