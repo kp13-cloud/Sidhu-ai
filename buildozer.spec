@@ -6,14 +6,14 @@ title = Sidhu AI
 # (str) Package name
 package.name = sidhuai
 
-# (str) Package domain (needed for android packaging)
+# (str) Package domain
 package.domain = com.sidhu.ai
 
 # (str) Source files to include
 source.include_exts = py,json,md,txt
 
 # (list) Application requirements
-requirements = python3
+requirements = python3,kivy
 
 # (str) Supported orientations
 orientation = portrait
