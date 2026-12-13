@@ -1,54 +1,42 @@
-# Geo-Tracker & Visitor Intelligence Tool
+# Sidhu AI - Autonomous Terminal Assistant
 
-An educational security awareness and intelligence tool built with Python and Flask. It demonstrates how web applications capture visitor metadata (IP, User-Agent, timestamps) and request browser-based Geolocation permissions.
+Sidhu AI is a powerful, interactive Python-based terminal AI assistant designed for Termux and Linux environments. It features custom ASCII art banners, interactive chat handling, persistent memory, and modular security/utility tools integrations.
 
 ## Features
 
-- **Local Web Server**: Built using Flask to host a lightweight verification page.
-- **Visitor Metadata Logging**: Captures incoming public IPs, User-Agent strings, and precise timestamps, storing them securely in `visitor_logs.json`.
-- **Browser Geolocation Prompt**: Requests high-accuracy GPS coordinates via HTML5 Geolocation API with user consent.
-- **CLI Interface**: Colored terminal dashboard displaying live visitor requests as they occur.
-- **Convenience Shortcuts**: Includes shell scripts for quick launching in Termux or Linux environments.
+- **Interactive Terminal Assistant**: Rich colored CLI interface with custom banners and responsive chat loops.
+- **Modular Tool Integration**: Built-in orchestration for security recon, passvault, ADB utilities, and visitor/police tracers.
+- **Persistent Memory**: Remembers user preferences, project facts, and context across sessions.
+- **Termux & Linux Ready**: Optimized for mobile and desktop terminal environments with shortcut scripts.
 
 ---
 
 ## Files Included
 
-- `visitor_tracker.py`: Main Flask application and CLI dashboard.
-- `location_shortcut.sh`: Bash script to launch the tracker quickly.
-- `adb_pin_tool.py`: Additional security utility for testing ADB connectivity and lock screen mechanics.
+- `sidhu_ai.py`: Core application script for Sidhu AI.
+- `sidhu_ai_shortcut.sh`: Quick launcher script.
+- Various security and reconnaissance tool modules (`passvault.py`, `nexus_recon.py`, `police_tracer_tool.py`, etc.).
 
 ---
 
 ## Disclaimer
 
-> **WARNING:** This tool is created strictly for **educational purposes, security awareness, and authorized penetration testing**. Do not use this tool against targets without explicit prior written authorization. The author assumes no liability for misuse.
+> **WARNING:** This tool is created strictly for **educational purposes, personal productivity, and authorized testing**. Use responsibly.
 
 ---
 
 ## Installation & Usage
 
 ### Prerequisites
-Make sure you have Python 3 and pip installed.
+Make sure you have Python 3 and required packages installed.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/geo-tracker-tool.git
-cd geo-tracker-tool
-pip install flask pyfiglet
+git clone https://github.com/kp13-cloud/sidhu-ai.git
+cd sidhu-ai
+pip install -r requirements.txt # or install required modules (e.g., requests, pyfiglet)
 ```
 
 ### Running the Tool
-```bash
-python3 visitor_tracker.py
+```python
+python3 sidhu_ai.py
 ```
-
-To expose it publicly for testing (e.g., via port forwarding or tunneling like Cloudflare Tunnels / ngrok):
-```bash
-# Example using cloudflare tunnel
-cloudflared tunnel --url http://127.0.0.1:5000
-```
-
----
-
-## License
-Educational Use Only. See code headers for details.
